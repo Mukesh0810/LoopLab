@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>LoopLab StoryMode</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #4913ec;
+      }
+      .active-link {
+        color: var(--primary-color) !important;
+        font-weight: 700;
+        border-bottom: 2px solid var(--primary-color);
+      }
+    </style>
+</head>
+<body class="bg-[#151122]">
+<div class="relative flex size-full min-h-screen flex-col text-white dark group/design-root overflow-x-hidden" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#2c2348] px-10 py-4">
+<div class="flex items-center gap-4">
+<div class="size-6 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h1 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">LoopLab</h1>
+</div>
+<nav class="flex flex-1 justify-center gap-8">
+<a class="text-gray-300 hover:text-white text-sm font-medium leading-normal transition-colors py-2" href="#">Home</a>
+<a class="text-gray-300 hover:text-white text-sm font-medium leading-normal transition-colors py-2" href="#">Explore</a>
+<a class="text-gray-300 hover:text-white text-sm font-medium leading-normal transition-colors py-2" href="#">Studio</a>
+<a class="text-gray-300 hover:text-white text-sm font-medium leading-normal transition-colors py-2" href="#">Live</a>
+<a class="text-sm font-medium leading-normal py-2 active-link" href="#">StoryMode</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-[#2c2348] transition-colors">
+<span class="material-symbols-outlined text-white">search</span>
+</button>
+<button class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-[#2c2348] transition-colors">
+<span class="material-symbols-outlined text-white">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-transparent hover:border-[var(--primary-color)] transition-all" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEOSLHq6638LPGqlg7uyXOfB8vzNKrDEcaZ6zLGa5inwlS9N9cbeHl4xcatPuBHJfEzl3UxsKssbN_N8LrExXqWuRTUuK_419MT16bYfg8oyKNidTmGdWFFnN-0vqCQdBl7UdoC-fdbOk7N_XEeTLyhDJgVC1juC59OEzR_7tm48qUaj4aBwwNne-TtG3UgKjrajQpKalV5emTclWZIPZkDx-CrDOrMG6E2bYMrrOSuLBImtcFTTXRdXMKm6vTq4qRBFj4bcS7SjJ1");'></div>
+</div>
+</header>
+<main class="px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-8">
+<div class="layout-content-container flex flex-col max-w-7xl w-full">
+<div class="relative w-full h-96 rounded-2xl overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWDBLmvHdbg0yQIOaTwuq8o38lE7PrJy9bvjJL6XCQzvjbsKjQ6nJsdpNE6thb-9GJ45jPHBKLWhpzg1aPb-8451U4zAR-9HEM4uwk3pmDRUAJvHM5M1JfyOhDmA0Yakry_0pVtIL7iiPHxAw_Ias0gtgGRIJvCwV-6zna6DIus2iuNxameKObN0kJw-dYIBqQ9VBCeawHh7FvalLIidX-uVooMGT3UA3onltyuspSghNohEm4I0xzUWSede4_D4DpevB5h3F6_uS2");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="relative h-full flex flex-col justify-end p-8 md:p-12">
+<h1 class="text-white text-4xl md:text-5xl font-bold leading-tight tracking-tight">LoopLab StoryMode</h1>
+<p class="text-gray-300 text-base md:text-lg font-normal leading-normal max-w-3xl mt-4">
+                  Dive into LoopLab's StoryMode, where each playlist unfolds as a narrative journey. Experience loops as chapters in a visual story, with smooth transitions and clear progress indicators.
+                </p>
+</div>
+</div>
+<section class="py-12">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-6">Featured Stories</h2>
+<div class="flex overflow-x-auto gap-6 pb-4 -mx-4 px-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex flex-col gap-4 rounded-lg min-w-80 group cursor-pointer">
+<div class="relative w-full aspect-video rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsHbeys6K5UFI3afO54bamUHuLM6DqZ5WRbje4KatMMGG4bOwnABmyiN649w2HMH0Hrig4Ngyxix8vmnVM3Eh4PYxF3w-JTlIH5XCcarTAEl9YczW18UVONoQRmi1Cc6Ydwor7kFzYI50eTMZQzLGqItIYmGpg4ulxRxedRq4bsNiuYxWqWAEHKYKFDrpaOpYkkjyivGekCKkgFsCb_GD2wL3mwYGleti_0norNPnOcCCqyrBOIss07hFWTU9TgSLmOOvpBmYTx7RM");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-lg font-semibold leading-normal">The Journey of Sound</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">A musical odyssey through diverse soundscapes.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg min-w-80 group cursor-pointer">
+<div class="relative w-full aspect-video rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCzYL0UZxjc0oA7q_s1fspRXyjwVramBQop7YN0UmWIKosmn1ggSwTnBOxkQoPJg7qvV8IpE1Dc81uZkmPOMvi9zDFikZ_sdIphqhkjy8SYBDXvvJyZcD65-2EU5IhSJI7q1SDGSR8QYXPolzOBugkDTpL11FNtaFbvhL4mClxmCicb1SCuQ7dLljeSZo9VLn99UTTCEodiWqhwV_vejyR8CMy8lxwXGzq6hqjRUJHGs7UbArAPz_8UOvOg9whj1fDtYMfB-F-wIvgj");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-lg font-semibold leading-normal">Echoes of the City</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">An urban exploration through sound and visuals.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg min-w-80 group cursor-pointer">
+<div class="relative w-full aspect-video rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZtxB2WkYOJTEG_s8xjK6OLEK2MFs19vQoPkLR_Kp7m7DlE45WsnSYFVlKfbD_GG7PSLMAbwv6jTBH2GxfXkgCUNtaRVmbxJwpi-tqSpShTaxKBfFefCBhTp2Ur6gYRrVE9ZVnkQJxeh1KDKfzkgmVD9thqPEvCTXfNI6CfJvjG6fvOmblJdr-c41J37I9xmxZTtqmdmK2rMU6RBVw1r4seSnnMKSE3PndgDi2a_sTkwSyDza1nPSyHwC5IqqkMMZdeqQzRNoWYLkH");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-lg font-semibold leading-normal">Rhythms of the Heart</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">A personal narrative told through rhythm and melody.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-12">
+<div class="flex flex-col items-center gap-6 rounded-2xl border-2 border-dashed border-[#3f3267] px-6 py-16 bg-[#1a142d] text-center">
+<span class="material-symbols-outlined text-5xl text-[var(--primary-color)]">movie_creation</span>
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Create Your Own Story</h2>
+<p class="text-gray-300 text-lg max-w-2xl mx-auto">
+                    Unleash your creativity. Combine loops, visuals, and transitions to craft a unique storytelling experience and share it with the world.
+                  </p>
+<button class="flex items-center justify-center gap-2 min-w-[84px] max-w-[480px] cursor-pointer overflow-hidden rounded-full h-12 px-6 bg-[var(--primary-color)] text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-80 transition-colors">
+<span class="material-symbols-outlined">add</span>
+<span class="truncate">Create Story</span>
+</button>
+</div>
+</section>
+<section class="py-12">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-6">Explore All Stories</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-6 gap-y-8">
+<div class="flex flex-col gap-3 group cursor-pointer">
+<div class="relative w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB01r_r3sqozGMzM0e-oA-6pAxAW30vf7wyH0MXOzgz9DMeZHGok8jcW34k48ISm382WDD91Xg41Pib4x-bNzL_Vxka9cuOr1sDJ0SWr4mTDJ-T7PAHij7ecCeEgOA6SAxJdSPJQVhyooBE5jgHWGCiKozNTD4EYQNe9g0onZOaOMqP5L9eNGITT66XQ2sTFDOimOa4czmQU0eavMuaH4GfEO7TB55SEQ-pjvkJcwXqr9P_f1g8GFu3oDQ8VyPN9wIuEv-vvQNMoEGh");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">The Silent Symphony</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">A story about finding harmony in silence.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group cursor-pointer">
+<div class="relative w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALIgGc07Ueh0Eh9BdkRFioJ4NoGjB3nQs_6wIfzyxzV5X9MYVQ2EH1L9J-nU95hUEmTrLo6vxa5guhGFuRy5pWcpUbJefLkoAffDchpjGcT9FABfs6qdrHCVSIGjruTQEfEQyNEMkgZAlHRKrM9LdyxFFAiB6-tCYkhvBrRjyI70M6hcgmVaxxtrSdZMkR-m_H7oaNc0VLOpARCPsHrLDe6pOH4ZX8WXXg_PCfDHiNxTNHnMWAFMFKtyd7AtUCpiXVMNls-fIwd4Cd");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">Neon Nights</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">A vibrant tale of city life after dark.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group cursor-pointer">
+<div class="relative w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBH3o6Pkj0FFRPDHXm-zSYUtV4Lxn3vS7EvCHuLZi6pHrt4MRjYqzSP3RIAdPEzIiSUC0SBvW6uGV8g9rIYfIb9UuWOLrmuf6Auq2JyV2fVmSMhHuOu0mwQiB6UpVxlXe1wGmQbUXIkNjnhrMa0ZqzVYpdziyIy9EGQtqfySjhQIaKsUFP53zfUlOTYlDRpKoo39J3-gdEB2lfr7O7_EakZVXADl3YiSCq-EYXEB6A8fDAJLJqTyGmjdhqBfWrLgNx9Q4phCauqYvnn");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">Whispers of the Wind</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">A journey through nature's gentle sounds.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group cursor-pointer">
+<div class="relative w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDwglnwVJ6stmWttFY9X_i86xVgcqIs-63tKXvNI4FQ1MW4F00n6Dznd7L0lKYbX1azF7AP8he6CtyeNw6E44gDBzf-VoIvUnzj49LxmDfg5BqsVHO5PYIgrmN96z8Qedq9jCYKN82dFKxfpZiPrgbS9Nwyui73nvJRa_t1_-yIA9a8OM_Yj_E2U7Jvc20VIWW_gpchGzQEqIrLSKEIqxPCEsVLXkqMO3OC_Llq7UnV8OgJmbQ46FFbxFtpIrt8HYdmq31BymKtq44m");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">The Urban Beat</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">An exploration of urban rhythms and energy.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group cursor-pointer">
+<div class="relative w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBcRNm_B56WALIqZpPzX0JqmcOAbKZLvWMFf78-cuVYT8JrAng7rXT0nyKSkCpwOXpmUP2QxRD9lzHnAJJA5Go9ltde6BkfRpVw5MuQvwTGwzHIbvnm8jmK02LcNbC5hfWgN04Iz3G9Wu0aHk8NJOGlkR1GnGIujF0l0jqCN4xTNnI8psFevpocGlzOyxvjmbbevxGVL169d1xAId6humk7qAt0A00jIZ2z7x5Xmx6DUYMLLw8bKDuhqpjpjvIPJNXErzH8HsnSiXgF");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">Dreamscapes</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">A collection of surreal and imaginative loops.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group cursor-pointer">
+<div class="relative w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbb2EwJkvt3Y84qBCOimYwBoV2RDpOIJzBtW_DgKPZAEzKCgb--5WaUrDBfFlUaZ91dc1KfUEUYLYJGxkzMferitmKFi4Lv-l1b9To06STQIkMc1eZVBEuNys0a-nQD2xIKKdyYYaI9L-yf9S6qMbPXi72qsPGicbr4VCjEhcTK0kZ4fwg5DqycUCW3d8i6ngXbcd3WfizLw8D6uTJsLf6xPeBGSWuyoVgP-8v5Y-eb1mzFjQbTTXEL_mggNAY47WjeAbSFrYWKtkr");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-2 right-2 p-2 bg-[var(--primary-color)] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</div>
+</div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">Echoes of the Past</p>
+<p class="text-[#a092c9] text-sm font-normal leading-normal">A nostalgic trip through time and sound.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

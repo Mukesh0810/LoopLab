@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #4913ec;
+      }
+      .loop-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .loop-card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+      }
+      .loop-card .overlay {
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+      .loop-card:hover .overlay {
+        opacity: 1;
+      }
+    </style>
+</head>
+<body class="bg-[#120F1D] text-white" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#2c2348] bg-[#120F1D]/80 px-10 py-4 backdrop-blur-sm">
+<div class="flex items-center gap-4">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tighter">LoopLab</h2>
+</div>
+<nav class="flex items-center gap-6 text-sm font-medium text-gray-300">
+<a class="transition-colors hover:text-white" href="#">Home</a>
+<a class="transition-colors hover:text-white" href="#">Explore</a>
+<a class="transition-colors hover:text-white" href="#">Create</a>
+<a class="text-white font-bold" href="#">Collection</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[#2c2348] text-gray-300 transition-colors hover:bg-[var(--primary-color)] hover:text-white">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA87BLfO3INyOht6exLO39ZveBDTxHNpmPU4boCyTOeTLsiDja6gmc1UdiKdu4gwwYSrDqlmFmEQnGcBWqTTXPk-24oPAthGdYtIb6psa0wNiokcCfpe3UoBdkCp6zCNn5DwLa-b4QN56WOKg0Lh6FoZbgUE7IgPznYgBwA7-3Qwe6rwkMTIKRStM4HvxGnbP1BjbAWAangCOgJ5dz9yo2aslZ-_MyKPfQZ1ETY7-Y8-3bLeGcaY-xcpCWvWG_qOfvqNVO3QwvGootZ");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 py-12 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-7xl">
+<div class="mb-12 text-center">
+<h1 class="text-5xl font-extrabold tracking-tighter text-white sm:text-6xl md:text-7xl">Your LoopCards Collection</h1>
+<p class="mx-auto mt-4 max-w-2xl text-lg text-gray-400">
+              A gallery of your unique, animated collectibles. Each card is a portal to a different mood and sonic landscape.
+            </p>
+</div>
+<div class="grid grid-cols-2 gap-6 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #ff4757">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIEA72f1gJG_vxQ0B-pW-o6tCann8azAgU3u_rrRqToqHNV-NpLzdLe4Smwx3hPGITlAUbBP3EBHggxQOSYTIRjvBRayXBE-o5q4SJlCHK6CjpY2fBoToK8HsUedyT3_Nbi2OKDVRTwTLwnN50pVX5KYIPqY929XYYRO2OJz9pTP1XcrS20Ouz5mN3BQyi4cKvo0SbZgAuSy5FsMItdOPbrZ9cc39_liiuhGOtRGuc2p7grDl2LMXD0sU2SXLPAtLf8mNp-HDljnmI");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Cosmic Drift</h3>
+<p class="text-sm text-gray-300">Chillwave</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #2ed573">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_dLl_No5nLa-kMMDwSclOn5UF-SKTfgPrLXGW_Q6uieb_XgDWXRpL3_e0QEGltklUHzh_FRiIx7MRyyQcrvzqK1cKKTpgBS_4KWD0IULX4HG9rrVd_uHJnOGV0tIkfVW_LarfUC6ngmG_5xfv5vFkSGKZSc6UrE4meLzgxSaEXJMDjKpvLHJXreluh9biNKHkuG8yeSA3OQxDA-EMV_sGcG-Pvko5RpAZslTkHF5xqToaP1JOdi45c6Jtau3NA8fnSGu8X9zdp34y");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Jungle Groove</h3>
+<p class="text-sm text-gray-300">Funk</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #ffa502">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBA5bVt2Zd-vtZKtbDkq7LhOTNB_goBcYtjI3MGU84mUwZFGVSoLDjamH-rfhMEU7f97V8qhjyg5dCQTFej1d9ImRqyuvHmVNPFUvRNgy9rpFLw78rjp6F0-l0IoIgEx2NY-oheBc2l1Zw767dlQBApLlBuUX6SkDY5aWNzoh0p8j8lP3TzWc-OY5SgQYXGmkuVlaOi4qCvvSaKEdDZZ0PmrZk0jpazTwLctkypeg8RGn0yIqfomATmqUmnHI2xP0u9nS36q0MRftnb");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Sunset Haze</h3>
+<p class="text-sm text-gray-300">Lofi Hip-Hop</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #1e90ff">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALq4_cGNLPKO67EqoNcK7awoijJou7ZsSn8fSLRBzn6sm3rqmHP_hMol-t7USovMA2NF-lV945uBfDOh22O-j0P5Hq-TQzJsOjD5rNPhzH_O6hBJBRwbctG1UF99m-Zy7eu6UH4oLsH4mvKahl8jAbXUss4ZbD_JqQ-gKUWFWO0guozfRMMBoGaZidRSrQYS2kV51XdpyP6NeD_nbWncpjvgd19bP3PBCWfto7hhrTThgxmA4JMVbZc-e157tb5Bh7roF-8byJoM0X");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Ocean Drive</h3>
+<p class="text-sm text-gray-300">Synthwave</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #ff6b81">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChmV4odwWNcJSCfYrIOpgZMGRKViOhxIFeG7umbJgsg80ZlZDZI2wSSepsy9QibktVekK7R556cXajedOoIbbHp5LMrBgmTBHWSrMMB_ydzxMd9r-3zJb9kN0KZzR99Ao_QLE3C4atgXYGKhz1ijFoRxYcaR1lGt4uhrrRcXd-PIhZBL8zeyXukKtfz6kjUzypmK2Vk39sOodrpeXEdUSyJ0oxv02Y14DdEZbWdjNPoPG3GSy7S_5OllI6fFwqmuax3zrFWjBMT6wi");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Tokyo Nights</h3>
+<p class="text-sm text-gray-300">Future Funk</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #7d5fff">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBHfd3WnygT-9E6oxivVTxb9mxiZGzV3UtUv2GUDOkrN3fjTp9NlT7hO3sH1SPI7JG0QtJr-KA_ziy2hqXcusOcETt1zfkGXK_BMOcgJWdobx4NQHHEP5KzgShAkKbPB0EONtJEK3beCbDQdJ3vlQZSW_KoajVNR4SITJ-H6gCcAsVAxXbOsgkYYG-PDUFERtc9fGqjzfyuWfRNbQJ1s7lSW7Yiaa0of4t14v4ht-ey2lffBZTWOVA8T6JRItSrqtz3IG2U3VwYFw8h");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Dream State</h3>
+<p class="text-sm text-gray-300">Ambient</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #ff9f43">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDIN9IfubOmLR9GCnP3xOS7svIeyuB2Xa2EFuU8OpaZa1pKBqMBIxSZaDUMPHW-Y2Kk1JAYSZ-_GfuAfnJQ_ClabktneRcasUDPEGn8W5hnxyYl_-z2fN8PfTZ2PJOw0tF6M-WkjlNN1x-p7VxMgBGUEHlPhsBFjdGjerBJNN29GWgJdgkNPBvD2OebiBTMLXkRQ1Ke6dOGQFUJ4TVE6EWD3_fesUt89b5B25Hy5lIQtpirLTXiXMGmgd4cdmXbM7S6lXfl-7HZTkUG");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Desert Sun</h3>
+<p class="text-sm text-gray-300">Worldbeat</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #48dbfb">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6bitpJl0YKA2CGz_VwKQ2OQDkL8PZyFYFLNfnsQz9ssqLivKlcjDOLYkPLGs5DC9d24mHvL4smc6IClP8cUzAeXk95nHl3Qxt93-JzUB1AQybJkMgl_Sz2NRM6fj3G66SOC30TLHTnY4SH6uYwNAp0DhmBXB3Wf7dsj58FjYTHeNj9XT6AKjVfNUgRY1KtKT0YgxmZiIrfdSmmlevk9xBP3aRAKMyQ8Y45H89cBknmHdQnBKjX8ZK3PHlgI-kbB7AutuMz4NKL6UV");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Glacier</h3>
+<p class="text-sm text-gray-300">IDM</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #f368e0">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAz59_87jevihZJBSR7lRBZ-DgkZi5NMLm30wm77PaLFiXhc5l6Llm5HLXalE4ajmAnI0YnfFTzWyvew9e3oHkOp6oWYvnTAZxxgV06BgE2KLyfn8nZP31r4jbjgUk3uIZ6Pi8fdbi7k6jVA3B4DD0UwZw8GW6d9MjqAB4_729sSehZQs7kB4ywnCE0dk4HHbK1KjloETDaMLdAscPY0XjVqSxLpZV_HZXOhcDyMIkWGXsjwDDJis9Qr5CG8rLh1rMb6roBM_CrAWm");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Neon Romance</h3>
+<p class="text-sm text-gray-300">Pop</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #54a0ff">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_uXRYpH85HhFMyt144BXAx_YkfN_83vwVKXrz09hFO2P0kLlE4fczM-zGs0Z_5ccy7t8Wco3nF6XrzJcywrpdy7rjR0XK-z2HyGG90dFYRcCtCAeoKLKRNtWTOwPUT9DbLXaHklibT_ufVAnDs7LLzLfvFDchWSW8U8zmViz5MdOYvpsAbCYaWHkd3jX-NWG8U0H1LxJFenBT1oRrNAnJ0C9iU887LspeaKXEIeZb4711u70gwktiRhLd3BA-lkh7yUXrF4pV5DMv");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Cyber City</h3>
+<p class="text-sm text-gray-300">Techno</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #ee5253">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIcVbioEnIFgi7S_zim7lCBQ3yG8ll59QCq-P4skHl6cHN-eDSLHQGoPlrvmHmlCdoLALgxHx3W2K8QIIahvkUNBGJK4rm74nc65pSDMKkO-IFfQZbsOp3WsYjKFexMTmK-c5V0MdGpcl-ZsXPFjhkqDWX3pUQ6TYYZTdVY044-CsE3rcdSwmhGYLprphvkZjumaz-gVHebOFBILPervKrRLnYphsvfV52ZCu990q_rODVuuctwIkJY327cZcTTMxaPM-ZOFycUdbp");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Rogue Wave</h3>
+<p class="text-sm text-gray-300">Rock</p>
+</div>
+</div>
+<div class="group loop-card relative aspect-square overflow-hidden rounded-2xl border-2 border-transparent" style="--vibe-color: #0abde3">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2ayMHOlB_Mt7FF_qvxDjCf8IIuUskz0cTsTm6KTxmJH0FbBvCIHp_ZsjERhHrVScyhlxvKu5963grFiZ2tGr7zSk12pWuH-7bBcznvdOUfPGdBXfnlq6bhwxkjFOVSINEjiDHVW6B9SQitJSSaLzZIzcowH92ELmnoYNDtAbHJ2XhrtPUX_m7xs4V5pDqEeNCIxSJS1N_xzUVCqtD2PA_UiipFAbR_2AJf1DWDBT5ts2X-XElzuMFkpdzQCIZ-5GyPai1YPqHIMkc");'></div>
+<div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 flex flex-col justify-end">
+<h3 class="font-bold text-lg">Aqua Soul</h3>
+<p class="text-sm text-gray-300">Deep House</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

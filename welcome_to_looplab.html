@@ -1,0 +1,75 @@
+<html><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<style type="text/tailwindcss">
+      :root {
+        --electric-indigo: #4f00ff;
+        --neon-coral: #ff5b5b;
+        --matte-charcoal: #2c2c2c;
+        --off-white: #f3f3f3;
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--matte-charcoal);
+      }
+      .logo-circle {
+        border-radius: 50%;
+        border-width: 4px;
+        position: absolute;
+        transition: all 0.3s ease;
+      }
+      .logo-circle-1 {
+        border-color: var(--electric-indigo);
+        width: 100px;
+        height: 100px;
+        top: 0;
+        left: 0;
+      }
+      .logo-circle-2 {
+        border-color: var(--neon-coral);
+        width: 100px;
+        height: 100px;
+        top: 25px;
+        left: 50px;
+      }
+    </style>
+<title>LoopLab - Welcome</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+</head>
+<body class="bg-[var(--matte-charcoal)] text-[var(--off-white)]">
+<div class="relative flex size-full min-h-screen flex-col items-center justify-center p-4 overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-10">
+<div class="absolute top-[-10%] left-[-5%] w-72 h-72 bg-[var(--electric-indigo)] rounded-full filter blur-3xl opacity-50"></div>
+<div class="absolute bottom-[-10%] right-[-5%] w-72 h-72 bg-[var(--neon-coral)] rounded-full filter blur-3xl opacity-50"></div>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="relative mb-8 h-[125px] w-[150px]">
+<div class="logo-circle logo-circle-1"></div>
+<div class="logo-circle logo-circle-2"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="text-4xl font-bold text-white tracking-widest">L</span>
+</div>
+</div>
+<h1 class="text-5xl font-bold tracking-tight mb-4">
+<span class="text-white">Loop</span><span class="text-[var(--electric-indigo)]">Lab</span>
+</h1>
+<p class="text-lg text-[var(--off-white)]/80 mb-12">Infinite Vibes. One Lab.</p>
+<div class="flex flex-col sm:flex-row gap-4 w-full max-w-sm">
+<button class="flex-1 text-lg font-semibold rounded-full h-14 px-8 bg-[var(--electric-indigo)] text-white hover:bg-indigo-500 transition-colors duration-300 transform hover:scale-105">
+            Sign Up
+          </button>
+<button class="flex-1 text-lg font-semibold rounded-full h-14 px-8 bg-white/10 text-white border border-white/20 hover:bg-white/20 transition-colors duration-300 transform hover:scale-105">
+            Log In
+          </button>
+</div>
+</div>
+<footer class="absolute bottom-4 text-center text-xs text-white/40">
+<p>© 2024 LoopLab. All rights reserved.</p>
+</footer>
+</div>
+
+</body></html>

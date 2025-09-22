@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>LoopLab Live</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --electric-indigo: #6f00ff;
+        --neon-coral: #ff5b5b;
+        --matte-charcoal: #2a2a2a;
+        --tamil-gold: #ffc700;
+        --background-dark: #121212;
+      }
+      .bg-electric-indigo {
+        background-color: var(--electric-indigo);
+      }
+      .text-electric-indigo {
+        color: var(--electric-indigo);
+      }
+      .border-electric-indigo {
+        border-color: var(--electric-indigo);
+      }
+      .bg-neon-coral {
+        background-color: var(--neon-coral);
+      }
+      .text-neon-coral {
+        color: var(--neon-coral);
+      }
+      .bg-tamil-gold {
+        background-color: var(--tamil-gold);
+      }
+      .text-tamil-gold {
+        color: var(--tamil-gold);
+      }
+      .bg-matte-charcoal {
+          background-color: var(--matte-charcoal);
+      }
+    </style>
+</head>
+<body class="bg-[var(--background-dark)]" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="flex flex-col min-h-screen">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#2c2348] px-10 py-4 shadow-lg sticky top-0 z-10 bg-[var(--background-dark)]">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-electric-indigo">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h1 class="text-white text-2xl font-bold tracking-tight">LoopLab</h1>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-gray-300 hover:text-white text-base font-medium transition-colors" href="#">Home</a>
+<a class="text-gray-300 hover:text-white text-base font-medium transition-colors" href="#">Explore</a>
+<a class="text-gray-300 hover:text-white text-base font-medium transition-colors" href="#">Create</a>
+<a class="text-white text-base font-bold border-b-2 border-electric-indigo pb-1" href="#">Live</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-gray-300 hover:text-white transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="text-gray-300 hover:text-white transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-0 right-0 block h-2 w-2 rounded-full bg-neon-coral ring-2 ring-white"></span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-electric-indigo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2RAezNb4t3D-kZYzkePnapHz_pE-xHHTiEdvCaLYkemLCIiAuyT4nwrgXuFmTvtKuOwz5IFEBHAdb_X4nHYAwgZYPfXlDOqyt1eJLsiR_3v41QuSEcxMlBJ-i4W1kPxyqRvXpK3tYBKESAsyXhN3FCSLg5DmCb1HUboBs93_H4WbPyVVDcmJlpSYZtRyCPgr57Gjcm-Tgip5tTcap0j_oeis9N6MwFkdted0yYznZbkg5slfsbttsekBkInpWnhNIxw2sIE9wZSYS");'></div>
+</div>
+</header>
+<main class="flex-1 grid grid-cols-1 lg:grid-cols-3 gap-8 p-8">
+<div class="lg:col-span-2 flex flex-col gap-6">
+<div class="relative flex items-center justify-center bg-black bg-cover bg-center aspect-video rounded-2xl overflow-hidden shadow-2xl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWRg_FGcXXE48ufz7PdfT0cpcvB4j8sBMiQfkbxa9B4NF-RZcaZ-4Sxbza_EZR7gaFoCTrAIwN-aw3i7uUBDkhqJjNRA0WY9H_NfyBuqp6pLRS-4UTPQurMiIQoEzYJPcGXRHwa4aQ4c55ayL94HoJV5ExNm6h72_nUAi57tn0ApKoWxSah7zLKKI8ogf48HiaGfDw6tWSuopoDQKP--WBV5D4bRtNl_3UNJYcx8xluCf6SDDtquAFhe_Md8qS_kyshLDpfDPlS3tV");'>
+<div class="absolute top-4 left-4 bg-neon-coral text-white px-3 py-1 rounded-full text-sm font-bold flex items-center gap-2">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-white"></span>
+</span>
+                LIVE
+              </div>
+<button class="flex shrink-0 items-center justify-center rounded-full size-20 bg-white/20 backdrop-blur-sm text-white hover:bg-white/30 transition-all duration-300 scale-100 hover:scale-110">
+<span class="material-symbols-outlined text-5xl">play_arrow</span>
+</button>
+</div>
+<div class="bg-matte-charcoal p-6 rounded-2xl shadow-lg">
+<h2 class="text-white text-2xl font-bold mb-4">Vote on the Next Vibe</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-4">
+<label class="group relative cursor-pointer">
+<input class="sr-only" name="vibe" type="radio"/>
+<div class="text-center p-4 rounded-xl border-2 border-gray-700 group-hover:border-electric-indigo transition-all duration-200 text-gray-300 group-has-[:checked]:border-electric-indigo group-has-[:checked]:bg-electric-indigo/20 group-has-[:checked]:text-white">
+<p class="font-semibold">Chill Beats</p>
+</div>
+</label>
+<label class="group relative cursor-pointer">
+<input class="sr-only" name="vibe" type="radio"/>
+<div class="text-center p-4 rounded-xl border-2 border-gray-700 group-hover:border-electric-indigo transition-all duration-200 text-gray-300 group-has-[:checked]:border-electric-indigo group-has-[:checked]:bg-electric-indigo/20 group-has-[:checked]:text-white">
+<p class="font-semibold">Energetic Dance</p>
+</div>
+</label>
+<label class="group relative cursor-pointer">
+<input checked="" class="sr-only" name="vibe" type="radio"/>
+<div class="text-center p-4 rounded-xl border-2 border-gray-700 group-hover:border-electric-indigo transition-all duration-200 text-gray-300 group-has-[:checked]:border-electric-indigo group-has-[:checked]:bg-electric-indigo/20 group-has-[:checked]:text-white">
+<p class="font-semibold">Ambient Soundscapes</p>
+</div>
+</label>
+<label class="group relative cursor-pointer">
+<input class="sr-only" name="vibe" type="radio"/>
+<div class="text-center p-4 rounded-xl border-2 border-gray-700 group-hover:border-electric-indigo transition-all duration-200 text-gray-300 group-has-[:checked]:border-electric-indigo group-has-[:checked]:bg-electric-indigo/20 group-has-[:checked]:text-white">
+<p class="font-semibold">Experimental Mix</p>
+</div>
+</label>
+</div>
+<div class="flex justify-center">
+<button class="w-full md:w-auto flex items-center justify-center gap-2 rounded-xl h-12 px-8 bg-electric-indigo text-white text-base font-bold hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">how_to_vote</span>
+<span>Submit Vote</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-matte-charcoal rounded-2xl shadow-lg flex flex-col">
+<h2 class="text-white text-2xl font-bold p-6 border-b border-gray-700">Live Chat</h2>
+<div class="flex-1 p-6 space-y-6 overflow-y-auto">
+<div class="flex gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWHBEAhiRuyj6WTCAFxCJtVtxX_x1fEex1V52jvdPwjPHKsQIIx3CuAXLCOsjyva2riUCCK9LONnM484VnuoRsv0faybE3WQtiGHv2M7mbWFUBrFAjuugO4o29Y3tC0jaLxqSng4eBa8DkWFJGFmIwuZ1iZOzvGYlsD9G8fw6QexIiPm2LZOmi5mCYcFY7dSeWYMNru2H_C6fTgMF-S03kYmn-DCSoYJ87tw6qw5Q34Fdlj08t5qT7awwq4vgO0DWiCj2FD64iS3JH");'></div>
+<div>
+<div class="flex items-baseline gap-2">
+<p class="text-tamil-gold text-sm font-bold">Liam</p>
+<p class="text-gray-400 text-xs">2 min ago</p>
+</div>
+<p class="text-white text-sm">This stream is fire! Loving the visuals. 🔥</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8DXfjTrcJBw5BnDZat1Dnq6U5TuPGLgIj6AmLoAADscSkjJZHiQVUp6SUgXPZJvPNyFt6YKN7NHeI9YPsoVNZ7OL7ual9PUYswDq8Yi_6Lb_QA_7lMKkGfEJoKAwl0UZzDRB00LRZOyZEmJHvOHNQ0NOqRXN6dVJPFIx1y0TWztmtbIdLnhhBr7vSXh8pg4_sQgx3Q1VqKlaW1q-E0tVjmsLKZpljY49qJo9icF7gObG5fJTZ-taBfjjJE8Af3hVjczFq6xSjGjeD");'></div>
+<div>
+<div class="flex items-baseline gap-2">
+<p class="text-neon-coral text-sm font-bold">Sophia</p>
+<p class="text-gray-400 text-xs">5 min ago</p>
+</div>
+<p class="text-white text-sm">Can we get some more experimental vibes?</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDxbOxK5Bh8ppm-rSijp7FqfJKZM7Q4UWzLXyTabouwTAKqjkmK88D7RSDxr29oL0iaHo1MAGfWBrcL7nET7M3T_ngj6ybn96ghYoKyOBdgDA4DaeJR5yzIGRQYJ_IwVI-XHfiGOWzk0q37iJ3kksj2ave70NlW-YuWziLANSs6EFyzdtn6hCk0RfHU5OvJntoyLcQNIS2H4-uzOlmpoWElyTOUYoNznmjCcuoNo0S9YgG5wKq6Dk6PNZWebrrMGfBHNz2HkAO7Zp_j");'></div>
+<div>
+<div class="flex items-baseline gap-2">
+<p class="text-electric-indigo text-sm font-bold">Ethan</p>
+<p class="text-gray-400 text-xs">10 min ago</p>
+</div>
+<p class="text-white text-sm">The energy is insane! Perfect for a campus party. 🎉</p>
+</div>
+</div>
+</div>
+<div class="p-4 border-t border-gray-700">
+<form class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpTlMSjx0VB15EFOLuBp-4oZKC67SGaTbpUYCCj9HkyWushabFx5ZBTuDjf_rhiUebzQaiRSFWXgOVtyljCz1tawp13f0Hc2WsEGVIAEnIVcWQKmG_g8RoTnLF0N88ZDBTvpxBzO39MD-9KfxYo0MlAI3leJ4C4BVL7dY1pWePvCUOCYbPzHnLImcI-tKSGkif7sawFEjIddpAidJH904hLlD50Ivo2-b70Fd9TY4BJkHuBa_hf9cOeCV3emKPqukRQncMjIOs4rA9");'></div>
+<input class="flex-1 bg-gray-700 text-white placeholder-gray-400 rounded-full px-4 py-2 border-transparent focus:border-electric-indigo focus:ring-0 transition-colors" placeholder="Type your message..." type="text"/>
+<button class="flex items-center justify-center size-10 rounded-full bg-electric-indigo text-white hover:opacity-90 transition-opacity" type="submit">
+<span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

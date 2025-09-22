@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --electric-indigo: #4913ec;
+        --neon-coral: #ff5b5b;
+        --matte-charcoal: #2c2348;
+        --tamil-gold: #ffc700;
+        --background-color: #151122;
+      }
+      .mood-card {
+        @apply relative flex flex-col items-center justify-center p-8 rounded-lg cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105;
+        background-size: 200% 200%;
+      }
+      .mood-card:has(input:checked) {
+        @apply ring-4 ring-offset-2 ring-offset-[--background-color] ring-[--electric-indigo];
+      }
+      .mood-card.chill {
+        background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b);
+        animation: gradient-animation 10s ease infinite;
+      }
+      .mood-card.energetic {
+        background: linear-gradient(135deg, #ff4e50, #f9d423);
+        animation: gradient-animation 10s ease infinite;
+      }
+      .mood-card.focus {
+        background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+        animation: gradient-animation 10s ease infinite;
+      }
+      .mood-card.dreamy {
+        background: linear-gradient(135deg, #6d28d9, #d946ef);
+        animation: gradient-animation 10s ease infinite;
+      }
+      .mood-card.reflective {
+        background: linear-gradient(135deg, #1e293b, #475569, #94a3b8);
+        animation: gradient-animation 10s ease infinite;
+      }
+      @keyframes gradient-animation {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+    </style>
+</head>
+<body class="bg-[--background-color] text-white" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[--matte-charcoal] px-10 py-4">
+<div class="flex items-center gap-4">
+<svg class="size-8 text-[--electric-indigo]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 0C10.745 0 0 10.745 0 24C0 37.255 10.745 48 24 48C37.255 48 48 37.255 48 24C48 10.745 37.255 0 24 0ZM34 26H14C12.895 26 12 25.105 12 24C12 22.895 12.895 22 14 22H34C35.105 22 36 22.895 36 24C36 25.105 35.105 26 34 26Z" fill="currentColor"></path>
+<path d="M24 12V36" stroke="#151122" stroke-width="4"></path>
+</svg>
+<h1 class="text-xl font-bold tracking-tighter">LoopLab</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+<a class="hover:text-white transition-colors" href="#">Home</a>
+<a class="hover:text-white transition-colors" href="#">Explore</a>
+<a class="text-white font-semibold" href="#">Mood Mixer</a>
+<a class="hover:text-white transition-colors" href="#">LoopSync AI</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[--matte-charcoal] transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDgpBSvUtmYK5UWMuiJr-2hXsY3hr7mh8w15gubb8JZ8mEvm6ZrArz02dw_sb14minrKkMgVvuI1mng9L9Ac8451_HaDq5XEG64Daawzxf1Vejmr8N_fjRSIQKhOQqovsucsGxvhdiAs93UPkuVUsXBHxaU4oRHVwYATzfS2TtAW8QAmCPGKBz9LwlHkCWIiZUn3-sLDH08rgdfQJNn2iLl003Ca8kw2aYNWyiPvqf99nz3bFJli21ac-Yia6F-3QRcHxZlcTM8XV71");'></div>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center justify-center p-8">
+<div class="w-full max-w-4xl text-center">
+<h2 class="text-5xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400">
+            Mood Mixer
+          </h2>
+<p class="mt-4 text-lg text-gray-400 max-w-2xl mx-auto">
+            Select a mood and let our LoopSync AI curate a unique audiovisual experience just for you.
+          </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mt-12 w-full max-w-5xl">
+<label class="mood-card chill">
+<span class="text-2xl font-bold tracking-wide text-white drop-shadow-md">Chill</span>
+<input class="absolute h-0 w-0 opacity-0" name="mood" type="radio"/>
+</label>
+<label class="mood-card energetic">
+<span class="text-2xl font-bold tracking-wide text-white drop-shadow-md">Energetic</span>
+<input class="absolute h-0 w-0 opacity-0" name="mood" type="radio"/>
+</label>
+<label class="mood-card focus">
+<span class="text-2xl font-bold tracking-wide text-white drop-shadow-md">Focus</span>
+<input class="absolute h-0 w-0 opacity-0" name="mood" type="radio"/>
+</label>
+<label class="mood-card dreamy">
+<span class="text-2xl font-bold tracking-wide text-white drop-shadow-md">Dreamy</span>
+<input class="absolute h-0 w-0 opacity-0" name="mood" type="radio"/>
+</label>
+<label class="mood-card reflective">
+<span class="text-2xl font-bold tracking-wide text-white drop-shadow-md">Reflective</span>
+<input class="absolute h-0 w-0 opacity-0" name="mood" type="radio"/>
+</label>
+</div>
+<div class="mt-12">
+<button class="flex items-center justify-center gap-2 rounded-full h-14 px-8 bg-gradient-to-r from-[--electric-indigo] to-purple-600 text-white text-lg font-bold tracking-wide shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span>Generate Playlist</span>
+</button>
+</div>
+</main>
+</div>
+
+</body></html>

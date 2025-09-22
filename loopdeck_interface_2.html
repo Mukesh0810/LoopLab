@@ -1,0 +1,149 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --electric-indigo: #4F46E5;
+        --neon-coral: #FF5E6C;
+        --matte-charcoal: #2E2E2E;
+        --tamil-gold: #FFC700;
+        --background: #1A1A2E;
+      }
+      .sparkle-icon {
+        animation: sparkle 1.5s infinite;
+      }
+      @keyframes sparkle {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.2); opacity: 0.7; }
+      }
+    </style>
+</head>
+<body class="bg-[var(--background)] text-white" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="flex min-h-screen">
+<aside class="w-80 bg-[#161A34] flex flex-col border-r border-gray-800">
+<div class="p-4 border-b border-gray-800">
+<div class="flex items-center gap-2 mb-6 px-2">
+<div class="p-1.5 bg-[var(--electric-indigo)] rounded-lg">
+<svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 19V6l12-3v13M9 19c-1.105 0-2 .895-2 2s.895 2 2 2 2-.895 2-2-.895-2-2-2zm12-13c-1.105 0-2 .895-2 2s.895 2 2 2 2-.895 2-2-.895-2-2-2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h2 class="text-xl font-bold">LoopLab</h2>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+<input class="w-full bg-[#2E2E3A] border border-gray-700 rounded-lg py-2 pl-10 pr-4 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--electric-indigo)]" placeholder="Search tracks" type="text"/>
+</div>
+</div>
+<div class="flex-grow overflow-y-auto">
+<div class="flex border-b border-gray-800">
+<button class="flex-1 text-center py-3 border-b-2 border-[var(--electric-indigo)] text-[var(--electric-indigo)] font-semibold">Tracks</button>
+<button class="flex-1 text-center py-3 text-gray-400 hover:text-white">Videos</button>
+</div>
+<ul class="p-2">
+<li class="flex items-center gap-4 p-2 rounded-lg hover:bg-[#2E2E3A] cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXlXN900mulzTTwPSEzK13Yd99EZtUzwt7Sf_YG8QgFiLhDQCAHc-sntuy9FpA_JwSzJg1QEPkfmQs7UwGcIahQYkFzU5SoGM3kJbokST0ynhSDL1_z-OEva9apKRpU64Ui2TOLjRpyOUIuZmfXxaLwHMz2-B1Tock-HzbCjefu1boIUkNGEz1HN-pvvUHmBmexJoVq86CjyVyFSZ2QrbGPZ6zM4ZRFG7BxOW8YKBXmk_fXZYaciahLlS8oBQ4zG4nmuLWLWmlhv7K");'></div>
+<div>
+<p class="font-semibold">Neon Pulse</p>
+<p class="text-sm text-gray-400">Electronic</p>
+</div>
+</li>
+<li class="flex items-center gap-4 p-2 rounded-lg hover:bg-[#2E2E3A] cursor-pointer bg-[#2E2E3A]">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBJhpKSPETSYgXO85xC-RqNsL09-oq33dO01hmcq5TZiXBnNPGSWeJ6RbWxkDxH08deiw1zTd-1CdczJTVEftOzU7Vca1ZHE2key8UNOtp5q91Gb7jsQKfLharYCq3HUb1TOFV3Jjb9wudmXLigUsf21pLyUHkLugW0nCwW8WtVuVXPofFFnF5Jp5QhyeBMKy4mqWJ1yGo0PQieIzjnRbahnVjiaAHiBAI9t1WXCRZaVgnr2NyVjvxw9sGMEs5JZYDMTqXMkFH3-E_y");'></div>
+<div>
+<p class="font-semibold">Urban Beats</p>
+<p class="text-sm text-gray-400">Hip Hop</p>
+</div>
+</li>
+<li class="flex items-center gap-4 p-2 rounded-lg hover:bg-[#2E2E3A] cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuv-NjVoAkAiA47tkTZDUY7lXHex_IWpmKaYPaDFCJc9HRSujdkrVimP77JkcUVZTGvqt96SAUa8ekDwRaee1JI3Ajj_2dWSB3FGK8A2SUrh4DRATyJaR4ZZqi4da5ZBNdUSJ8AFbxPcZiDzSkGGzPJNVkzgngIpWtqDV1fFo-z4G4AoGjzfIT0pSDJXbnpN1sR5C0PSrdohXogE7cnyrUfDFGdO7SW6lr7jTH-whBwtqzjOAxk_TfcsMJCK34PhhxNm9X_wrBkkJf");'></div>
+<div>
+<p class="font-semibold">Serene Strings</p>
+<p class="text-sm text-gray-400">Classical</p>
+</div>
+</li>
+<li class="flex items-center gap-4 p-2 rounded-lg hover:bg-[#2E2E3A] cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiThLi0MDsK0aOiMK5w980JRvhFxHJuf0ONizKJPmCzSLB1BO3zb7PnpnnbK-G2dxasCgIkCZjbnzlTRx4AdngsWlXt4HvP9PYJSOHTYmR54BP_voS12RXJPaKZk5r1XyohlT-mh4LrVyRkDEIxBFahyB79p4JMD1BP2Z6kPWyoq1LTp0cOifEW0umHkwyZMn__7iPDoMCKWrT86JX-Coy7PO-wMd_HdU9lxlcFH2u0eGTXFXstI9Q7-u8E_bJn9D8Cs8LJf4Hfeb1");'></div>
+<div>
+<p class="font-semibold">Global Rhythms</p>
+<p class="text-sm text-gray-400">World</p>
+</div>
+</li>
+</ul>
+</div>
+</aside>
+<main class="flex-1 flex flex-col">
+<header class="flex items-center justify-end p-4 border-b border-gray-800 h-20">
+<div class="flex items-center gap-4">
+<button class="relative p-2 text-gray-400 hover:text-white focus:outline-none">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1 right-1 block h-2 w-2 rounded-full bg-[var(--neon-coral)]"></span>
+</button>
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBnrCoCgIWDQufYGbQORbcwAOv2FjCvTWblCJ-J0-E_VIivhXwOVISLh4QPFClZZGgMH9wyWIWyLPHj9qxhNkmgEA2r1rYvrJlhgO-rM7uOZJ_3Gs7h6s8C-A0iUSC2l4TTT4w_kw1UV9iCGTnvwLkL9Gs38WSH7kgocR6wI8q3_yHimgHRmE-ivhq4qM3mlFw47sT3WYLKUQHLH9V0v-ynhGmzyBvFwcfkpOZ477l0i-HxBcyf_2hCIDiXxqdFhEPU9GhY0MNSG7F");'></div>
+<div>
+<p class="font-semibold text-sm">John Doe</p>
+<p class="text-xs text-gray-400">Pro Member</p>
+</div>
+</div>
+</div>
+</header>
+<div class="flex-1 p-8">
+<div class="mb-8">
+<h1 class="text-4xl font-bold mb-2">LoopDeck</h1>
+<p class="text-gray-400">Drag and drop tracks/videos into custom loops.</p>
+</div>
+<div class="mb-8">
+<h3 class="text-lg font-semibold mb-4 text-gray-300">Loop Theme</h3>
+<div class="flex gap-4">
+<label class="cursor-pointer">
+<input checked="" class="sr-only peer" name="loop-theme" type="radio" value="study-flow"/>
+<div class="px-5 py-2 rounded-lg border-2 border-transparent peer-checked:border-[var(--electric-indigo)] bg-[#2E2E3A] peer-checked:bg-opacity-50 peer-checked:text-[var(--electric-indigo)] font-semibold transition-all">
+                  Study Flow
+                </div>
+</label>
+<label class="cursor-pointer">
+<input class="sr-only peer" name="loop-theme" type="radio" value="tamil-trap"/>
+<div class="px-5 py-2 rounded-lg border-2 border-transparent peer-checked:border-[var(--tamil-gold)] bg-[#2E2E3A] peer-checked:bg-opacity-50 peer-checked:text-[var(--tamil-gold)] font-semibold transition-all">
+                  Tamil Trap
+                </div>
+</label>
+<label class="cursor-pointer">
+<input class="sr-only peer" name="loop-theme" type="radio" value="global-chill"/>
+<div class="px-5 py-2 rounded-lg border-2 border-transparent peer-checked:border-[var(--neon-coral)] bg-[#2E2E3A] peer-checked:bg-opacity-50 peer-checked:text-[var(--neon-coral)] font-semibold transition-all">
+                  Global Chill
+                </div>
+</label>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-semibold text-gray-300">Loop Creation Area</h3>
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-2 bg-[#2E2E3A] text-white font-bold py-2 px-4 rounded-lg hover:bg-opacity-80 transition-colors group">
+<span class="material-symbols-outlined text-white group-hover:text-[var(--electric-indigo)] group-focus-within:text-[var(--electric-indigo)] sparkle-icon">auto_awesome</span>
+    LoopSync AI
+</button>
+<p class="text-sm text-gray-400 hidden">Syncing...</p>
+</div>
+</div>
+<div class="border-2 border-dashed border-gray-700 rounded-xl p-12 text-center bg-[#161A34] min-h-[400px] flex flex-col justify-center items-center">
+<div class="mb-4">
+<span class="material-symbols-outlined text-6xl text-gray-600">
+                    add_photo_alternate
+                  </span>
+</div>
+<h4 class="text-xl font-semibold mb-2">Drag and drop tracks/videos here</h4>
+<p class="text-gray-400">Start building your loop by adding media from the library.</p>
+<button class="mt-6 bg-[var(--electric-indigo)] text-white font-bold py-2 px-6 rounded-lg hover:bg-opacity-80 transition-colors">
+                    Browse Files
+                </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
